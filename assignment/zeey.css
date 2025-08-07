@@ -1,0 +1,30 @@
+.egg{
+    background-color: pink;
+    border: 19px solid blue;
+    color: black;
+    border-radius: 10px;
+    width: 500px;
+    height: 1000px;
+}
+
+.end{
+    text-align: center;
+    color: black;
+
+}
+.egg p{
+    margin: auto;
+
+}
+.form input{
+    display:block;
+    color: brown;
+} 
+.hii img{
+    width: 50%;
+    height: 50%;
+}
+
+.hooo {
+    position: sticky;
+}

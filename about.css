@@ -1,0 +1,21 @@
+.bag{
+    width:350px;
+    height:350px;
+    background-image: url(https://www.grazacacademy.com/static/media/adeniyi.96d47c6e9f6ad67f46f5.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+.boy{
+    width: 300px;
+    height: 300px;
+    background-image: url(https://www.grazacacademy.com/static/media/virtual-girl.a92199f805e7e81e4410.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: top;
+    border: 10px solid blue;
+    border-bottom: 10px solid black; 
+    border-radius: 10px ;
+
+
+}
+
